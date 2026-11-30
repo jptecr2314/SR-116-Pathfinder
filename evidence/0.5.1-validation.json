@@ -1,0 +1,9 @@
+{
+  "full": "run-09-full",
+  "regression": "run-08-regression",
+  "dllSha256": "7F23DE60325F94AC170D2DF1E9153159B700F023B6E2C24D5D7F037E46F0F8DF",
+  "contentSha256": "7DF0121217DC076EB2121FF3EB52AC565D3F6E098F1E16AE57A9A6A788A91566",
+  "scope": "Private offline game; low/high/faster-lateral surface targets; native ARAD positive control; normal loadout; native sensor datalink",
+  "sameBinary": true,
+  "passed": true
+}

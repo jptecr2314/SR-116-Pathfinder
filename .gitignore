@@ -1,0 +1,7 @@
+build/
+.deps/
+*.dll
+*.exe
+*.pdb
+*.log
+*.token

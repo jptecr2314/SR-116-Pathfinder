@@ -1,0 +1,8 @@
+{
+  "bundleSha256": "7DF0121217DC076EB2121FF3EB52AC565D3F6E098F1E16AE57A9A6A788A91566",
+  "test": "run-01-rcs",
+  "dllSha256": "F367B490D156BEFE27FBBB303768D6252D41D965E4A77D1BE7538734D66384B6",
+  "passed": true,
+  "scope": "Native game Unit.RCS after Awake, registration, separation and chute; no detection-range measurement",
+  "zipVerified": true
+}

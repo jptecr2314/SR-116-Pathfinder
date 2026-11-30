@@ -1,0 +1,1 @@
+{"name":"Pathfinder.Authoring.Editor","references":["Blueprinter.Editor"],"includePlatforms":["Editor"],"overrideReferences":true,"precompiledReferences":["Assembly-CSharp.dll","Assembly-CSharp-firstpass.dll","Mirage.dll"],"autoReferenced":false}

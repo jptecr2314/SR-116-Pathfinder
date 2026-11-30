@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "donorDefinition": 0.02,
+  "nativeLive": 0.02,
+  "pathfinderDefinition": 0.03,
+  "carrierLive": 0.03,
+  "carrierAfter": 0.03,
+  "repeated": 0.03,
+  "sensorDefinition": 0.02,
+  "stowed": 0.02,
+  "releasedValue": 0.02,
+  "underChute": 0.02,
+  "released": true,
+  "chute": true,
+  "distinct": true,
+  "multiplier": 1.5,
+  "scope": "Native game Unit.RCS after Awake, registration, separation and chute; no detection-range measurement"
+}

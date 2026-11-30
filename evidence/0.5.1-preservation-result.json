@@ -1,0 +1,6 @@
+{
+  "geminiLaunchHooks": true,
+  "carrierStage": true,
+  "sensorAndVisuals": true,
+  "geometry": true
+}

@@ -1,0 +1,5 @@
+{
+  "launchAndIdentity": true,
+  "allFlightSensorGeometryAndGuidance": true,
+  "automaticMountCompatibility": true
+}

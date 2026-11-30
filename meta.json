@@ -1,0 +1,16 @@
+{
+  "artifact": {
+    "fileName": "SR-116-Pathfinder-0.5.2.zip",
+    "dependencies": [
+      {
+        "version": "2.1.1",
+        "id": "com.nikkorap.blueprinter"
+      }
+    ],
+    "version": "0.5.2",
+    "gameVersion": "0.34.6",
+    "category": "preRelease",
+    "type": "plugin"
+  },
+  "id": "JPStagedReconPrototype"
+}
