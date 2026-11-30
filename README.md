@@ -2,8 +2,6 @@
 
 Experimental **single-player** reconnaissance missile for Nuclear Option. A Pathfinder carries a native Eyeball Mk.II sensor, releases it on a lofted trajectory, then turns toward the coordinates captured at launch. The sensor starts its motor on release and later descends beneath a native parachute, sharing detections through the faction datalink.
 
-**Developed with AI assistance.** See [AI_ASSISTANCE.md](AI_ASSISTANCE.md) for the disclosure and [QA.md](QA.md) for verified scope.
-
 ## Install
 
 Requires **Nuclear Option 0.34.6**, **BepInEx 5** and **Blueprinter 2.1.1 or newer**, installed separately.
@@ -36,3 +34,7 @@ The **0.5.2 tested binary is retained unchanged**. Its focused test checked live
 ## Source
 
 The repository includes the behavior source, private regression fixture and Blueprinter authoring recipe. Game/Unity assemblies, the Blueprinter installation and native extracted assets are not included. `build.ps1` needs a local compatible game installation and an existing C# compiler. The historical build was not deterministic; rebuilding is checked for equivalent IL, rather than promised to match the original DLL byte for byte. See `QA.md` and `authoring/README.md`.
+
+## Credits
+
+Developed with AI assistance. See [AI_ASSISTANCE.md](AI_ASSISTANCE.md).
